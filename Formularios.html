@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios </title>
+</head>
+<body>
+    <h1>Formulario Completo</h1>
+    <hr>
+    <form action="/enviar-dados" method="post">
+        <fieldset>
+            <legend>Informações pessoais</legend>
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome"
+            placeholder="Digite seu nome" required>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"
+            placeholder="seuemail@exemplo.com" required>
+
+            <label for="senha">senha:</label>
+            <input type="password" id="senha" name="senha"
+            placeholder="Digite sua senha" required>
+
+
+            <label for="idade">Idade:</label>
+            <input type="number" name="idade" id="idade" name="idade"
+            min="16" max="99" placeholder="Digite sua idade" required>
+
+
+            <label for="data-nascimento">Data de nascimento:</label>
+            <input type="date" id="data-nascimento" required>
+
+            <label for="genero">Genero:</label>
+            <select name="genero" id="genero" required>
+                <option value="Masculino">Masculino</option>
+                <option value="Feminino">Feminino</option>
+                <option value="Outro">Outro</option>
+                <option value="Prefiro_não_informar">Prefiro_não_informar</option>
+            </select>
+
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Outras informações</legend>
+            <details>
+                <summary>O que é um formulario?</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere quae quisquam recusandae ipsa accusantium quo ducimus eius ut explicabo repellendus.</p>
+            </details><br>
+            <label for="hora-cadastro">Horario preferido para contato:</label>
+            <input type="time" name="hora-cadastro" id="hora-cadastro" required>
+            <button type="submit">Cadastrar</button>
+        </fieldset>
+
+
+    </form>
+</body>
+</html>
